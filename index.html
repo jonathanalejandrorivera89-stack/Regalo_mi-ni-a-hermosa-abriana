@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Adriánita 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Música de fondo (Asegúrate de que tu archivo en la carpeta se llame exactamente: musica.mp3) -->
+    <audio id="musica" src="musica.mp3" loop></audio>
+
+    <div class="instrucciones">Haz clic en las páginas para avanzar en orden ✨</div>
+
+    <div class="libro-contenedor">
+        <div class="libro" id="libro">
+            
+            <!-- PORTADA -->
+            <div class="pagina portada" onclick="avanzar(0)">
+                <div class="frontal">
+                    <h1>Nuestra Historia en Letras</h1>
+                    <p>Un libro de amor para Adriánita ✨</p>
+                    <div class="decoracion">📖</div>
+                    <small>Toca para abrir...</small>
+                </div>
+                <div class="trasera"></div>
+            </div>
+
+            <!-- PAGINA 1: POEMA 1 + CUENTO 1 -->
+            <div class="pagina" onclick="avanzar(1)">
+                <div class="frontal">
+                    <h2>Poema I: Tu Mirada</h2>
+                    <!-- CAMBIA ESTE LINK POR TU FOTO DE SNOOPY -->
+                    <img src="https://i.pinimg.com/originals/ef/ba/62/efba62f209ca2cc400e8083212d64472.gif" alt="Snoopy 1" class="img-poema">
+                    <p class="texto-poema">
+                        Eres el faro en mi noche más oscura,<br>
+                        el dulce verso que mi alma recita,<br>
+                        en tu mirada encontré la ternura,<br>
+                        que en este mundo mi pecho necesita.
+                    </p>
+                </div>
+                <div class="trasera">
+                    <h2>Cuento I: El Hilo del Destino</h2>
+                    <!-- CAMBIA ESTE LINK POR TU PAISAJE -->
+                    <img src="https://i.pinimg.com/originals/8a/00/13/8a0013bf1934a9860222f92a61dc2633.gif" alt="Paisaje 1" class="img-cuento">
+                    <p class="texto-cuento">
+                        Había una vez dos almas separadas por la distancia, conectadas por un hilo invisible. A pesar del viento en contra, cada noche miraban la misma luna, sabiendo que el amor real no entiende de mapas ni de fronteras, sino de latidos compartidos.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PAGINA 2: POEMA 2 + CUENTO 2 -->
+            <div class="pagina" onclick="avanzar(2)">
+                <div class="frontal">
+                    <h2>Poema II: Sin Distancia</h2>
+                    <!-- CAMBIA ESTE LINK POR TU FOTO DE DOKI -->
+                    <img src="https://i.pinimg.com/originals/5b/89/03/5b89030592bffbe4f4fb15ed2a2894dd.gif" alt="Doki 1" class="img-poema">
+                    <p class="texto-poema">
+                        No importa el mapa ni los kilómetros hoy,<br>
+                        ni el silencio que a veces nos fustiga,<br>
+                        sabes perfectamente bien hacia dónde voy:<br>
+                        allá donde tu mano con la mía se liga.
+                    </p>
+                </div>
+                <div class="trasera">
+                    <h2>Cuento II: El Jardín Secreto</h2>
+                    <!-- CAMBIA ESTE LINK POR TU PAISAJE -->
+                    <img src="https://somosmarkdesigns.com/wp-content/uploads/2026/02/29-dibujo-pareja-snoopy-png-430x430.jpg" alt="Paisaje 2" class="img-cuento">
+                    <p class="texto-cuento">
+                        En un rincón oculto, existía un jardín que florecía cuando ella sonreía. El muchacho cuidaba ese jardín todos los días, regando las raíces con promesas de un hermoso futuro juntos bajo cielos dorados.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PAGINA 3: POEMA 3 + CUENTO 3 -->
+            <div class="pagina" onclick="avanzar(3)">
+                <div class="frontal">
+                    <h2>Poema III: Tu Sonrisa</h2>
+                    <!-- CAMBIA ESTE LINK POR TU FOTO DE SNOOPY -->
+                    <img src="https://i.pinimg.com/originals/23/2f/9f/232f9f0c9117a40c0e09ae658548612f.gif" alt="Snoopy 2" class="img-poema">
+                    <p class="texto-poema">
+                        Tu risa es melodía que desarma,<br>
+                        el tierno sol que borra mi desvelo,<br>
+                        la paz que le faltaba a toda mi alma,<br>
+                        el trozo que me toca de este cielo.
+                    </p>
+                </div>
+                <div class="trasera">
+                    <h2>Cuento III: Las Estrellas Guía</h2>
+                    <!-- CAMBIA ESTE LINK POR TU PAISAJE -->
+                    <img src="https://i.pinimg.com/originals/22/51/50/225150e9f3ad0fea992130234eb343d6.gif">
+                    <p class="texto-cuento">
+                        Un navegante solitario cruzaba mares de dudas, guiado únicamente por el brillo de la estrella más hermosa del firmamento. El recuerdo de sus ojos le daba la fuerza de un guerrero para llegar a su destino.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PAGINA 4: POEMA 4 + CUENTO 4 -->
+            <div class="pagina" onclick="avanzar(4)">
+                <div class="frontal">
+                    <h2>Poema IV: Lealtad Eterna</h2>
+                    <!-- CAMBIA ESTE LINK POR TU FOTO DE DOKI -->
+                    <img src="https://i.pinimg.com/originals/a2/7f/98/a27f98aae6e06cef898ef9d706868307.gif" alt="Doki 2" class="img-poema">
+                    <p class="texto-poema">
+                        Te elijo en la tormenta y en la calma,<br>
+                        en los días de sol y en los oscuros,<br>
+                        te entrego con honor toda mi alma,<br>
+                        rompiendo los más altos, fríos muros.
+                    </p>
+                </div>
+                <div class="trasera">
+                    <h2>Cuento IV: El Eco del Mar</h2>
+                    <!-- CAMBIA ESTE LINK POR TU PAISAJE -->
+                    <img src="https://i.pinimg.com/originals/b3/51/82/b351827b99f21142fbf563220801be83.gif" alt="Paisaje 4" class="img-cuento">
+                    <p class="texto-cuento">
+                        El joven pasaba tardes enteras dictándole poemas al mar, pidiéndole que cuidara el sueño de su amada. Ella, al despertar, sentía una brisa cálida en las mejillas, sabiendo que eran sus besos invisibles.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PAGINA 5: POEMA 5 + CUENTO 5 -->
+            <div class="pagina" onclick="avanzar(5)">
+                <div class="frontal">
+                    <h2>Poema V: Mi Destino</h2>
+                    <!-- CAMBIA ESTE LINK POR TU FOTO DE SNOOPY -->
+                    <img src="https://i.pinimg.com/originals/b9/6c/17/b96c17ba00f340b14260183b0502d89b.gif" alt="Snoopy 3" class="img-poema">
+                    <p class="texto-poema">
+                        Eres mi principio, mi final, mi suerte,<br>
+                        la página más linda que he leído,<br>
+                        mi único deseo es siempre quererte,<br>
+                        y bendecir el día en que te he conocido.
+                    </p>
+                </div>
+                <div class="trasera final">
+                    <h2>Nuestro Amor Eterno 💜</h2>
+                    <!-- CAMBIA ESTE LINK POR TU PAISAJE FINAL -->
+                    <img src="https://img1.picmix.com/output/pic/normal/0/9/9/8/11658990_7b49d.gif" alt="Paisaje Final" class="img-cuento">
+                    <p class="texto-cuento" style="text-align: center; font-weight: bold; font-size: 0.9rem;">
+                        Este libro no tiene un punto final, porque nuestra historia se escribe todos los días. Gracias por ser mi inspiración. <br><br> Siempre tuyo.
+                    </p>
+                    <button class="btn-reiniciar" onclick="reiniciarLibro(event)">Volver a leer 📖</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>>
